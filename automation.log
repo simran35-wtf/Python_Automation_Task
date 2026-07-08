@@ -1,0 +1,31 @@
+2026-07-08 07:46:14,412 - INFO - Program Started
+2026-07-08 07:46:25,770 - INFO - User entered the C:\Users\Pc\OneDrive\Desktop\Python_Automation_Task\TestFolder
+2026-07-08 07:46:25,772 - INFO - Folder found successfully.
+2026-07-08 07:46:25,773 - INFO - Found files:excelSheet.xlsx
+2026-07-08 07:46:25,773 - INFO - excelSheet.xlsx-->.xlsx
+2026-07-08 07:46:25,773 - INFO - Excel folder created.
+2026-07-08 07:46:25,775 - INFO - excelSheet.xlsx moved to Excel folder
+2026-07-08 07:46:25,775 - INFO - Found files:heloo.txt
+2026-07-08 07:46:25,775 - INFO - heloo.txt-->.txt
+2026-07-08 07:46:25,776 - INFO - Text folder created.
+2026-07-08 07:46:25,777 - INFO - heloo.txt moved to Text folder
+2026-07-08 07:46:25,777 - INFO - Found files:marks.xlsx
+2026-07-08 07:46:25,777 - INFO - marks.xlsx-->.xlsx
+2026-07-08 07:46:25,778 - INFO - marks.xlsx moved to Excel folder
+2026-07-08 07:46:25,778 - INFO - Found files:numpy.pdf
+2026-07-08 07:46:25,778 - INFO - numpy.pdf-->.pdf
+2026-07-08 07:46:25,778 - INFO - PDF folder created.
+2026-07-08 07:46:25,779 - INFO - numpy.pdf moved to PDF folder
+2026-07-08 07:46:25,779 - INFO - Found files:photo1.png
+2026-07-08 07:46:25,779 - INFO - photo1.png-->.png
+2026-07-08 07:46:25,780 - INFO - Images folder created.
+2026-07-08 07:46:25,780 - INFO - photo1.png moved to Images folder
+2026-07-08 07:46:25,781 - INFO - Found files:photo2.png.png
+2026-07-08 07:46:25,781 - INFO - photo2.png.png-->.png
+2026-07-08 07:46:25,781 - INFO - photo2.png.png moved to Images folder
+2026-07-08 07:46:25,782 - INFO - Found files:SMS_Assignment.pdf
+2026-07-08 07:46:25,782 - INFO - SMS_Assignment.pdf-->.pdf
+2026-07-08 07:46:25,783 - INFO - SMS_Assignment.pdf moved to PDF folder
+2026-07-08 07:46:25,783 - INFO - Skipped: SMS_Assignment.pdf
+2026-07-08 07:46:25,783 - INFO - Total files moved : 7
+2026-07-08 07:46:25,783 - INFO - Automation completed successfully.
